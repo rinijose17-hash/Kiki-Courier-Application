@@ -1,0 +1,28 @@
+C:\Work Space\Rini\Rini\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.exe
+C:\Work Space\Rini\Rini\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.deps.json
+C:\Work Space\Rini\Rini\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.runtimeconfig.json
+C:\Work Space\Rini\Rini\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.dll
+C:\Work Space\Rini\Rini\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.pdb
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.AssemblyInfoInputs.cache
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.AssemblyInfo.cs
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.csproj.CoreCompileInputs.cache
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.dll
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\refint\CourierApplication.dll
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.pdb
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.genruntimeconfig.cache
+C:\Work Space\Rini\Rini\Courier\CourierApplication\obj\Debug\net8.0\ref\CourierApplication.dll
+C:\Rini\Courier\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.exe
+C:\Rini\Courier\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.deps.json
+C:\Rini\Courier\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.runtimeconfig.json
+C:\Rini\Courier\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.dll
+C:\Rini\Courier\Courier\CourierApplication\bin\Debug\net8.0\CourierApplication.pdb
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.AssemblyInfoInputs.cache
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.AssemblyInfo.cs
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.csproj.CoreCompileInputs.cache
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.dll
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\refint\CourierApplication.dll
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.pdb
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\CourierApplication.genruntimeconfig.cache
+C:\Rini\Courier\Courier\CourierApplication\obj\Debug\net8.0\ref\CourierApplication.dll

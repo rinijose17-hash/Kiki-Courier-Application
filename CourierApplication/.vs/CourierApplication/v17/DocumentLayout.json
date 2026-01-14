@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{038E4D6C-A8A2-4359-8E70-BC3ECAD304EC}|..\\MSTest\\MSTest.csproj|c:\\work space\\rini\\rini\\courier\\mstest\\deliveryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038E4D6C-A8A2-4359-8E70-BC3ECAD304EC}|..\\MSTest\\MSTest.csproj|c:\\work space\\rini\\rini\\courier\\mstest\\discountservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\services\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:services\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\services\\deliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:services\\deliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\services\\shipmentoptimizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:services\\shipmentoptimizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038E4D6C-A8A2-4359-8E70-BC3ECAD304EC}|..\\MSTest\\MSTest.csproj|c:\\work space\\rini\\rini\\courier\\mstest\\shipmentoptimizertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\services\\inputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:services\\inputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|c:\\work space\\rini\\rini\\courier\\courierapplication\\models\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7669AB-5DAA-4E8D-9520-2CFF811513F8}|CourierApplication.csproj|solutionrelative:models\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShipmentOptimizerTests.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\MSTest\\ShipmentOptimizerTests.cs",
+              "RelativeDocumentMoniker": "..\\MSTest\\ShipmentOptimizerTests.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\MSTest\\ShipmentOptimizerTests.cs",
+              "RelativeToolTip": "..\\MSTest\\ShipmentOptimizerTests.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwAcAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:57:26.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShipmentOptimizer.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\ShipmentOptimizer.cs",
+              "RelativeDocumentMoniker": "Services\\ShipmentOptimizer.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\ShipmentOptimizer.cs",
+              "RelativeToolTip": "Services\\ShipmentOptimizer.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAowCwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:50:55.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeliveryServiceTests.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\MSTest\\DeliveryServiceTests.cs",
+              "RelativeDocumentMoniker": "..\\MSTest\\DeliveryServiceTests.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\MSTest\\DeliveryServiceTests.cs",
+              "RelativeToolTip": "..\\MSTest\\DeliveryServiceTests.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAiwC8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:43:29.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InputValidator.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\InputValidator.cs",
+              "RelativeDocumentMoniker": "Services\\InputValidator.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\InputValidator.cs",
+              "RelativeToolTip": "Services\\InputValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:41:49.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Models\\Vehicle.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Models\\Vehicle.cs",
+              "RelativeToolTip": "Models\\Vehicle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:39:21.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Offer.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Models\\Offer.cs",
+              "RelativeDocumentMoniker": "Models\\Offer.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Models\\Offer.cs",
+              "RelativeToolTip": "Models\\Offer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:38:12.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiscountServiceTests.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\MSTest\\DiscountServiceTests.cs",
+              "RelativeDocumentMoniker": "..\\MSTest\\DiscountServiceTests.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\MSTest\\DiscountServiceTests.cs",
+              "RelativeToolTip": "..\\MSTest\\DiscountServiceTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:23:34.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeliveryService.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\DeliveryService.cs",
+              "RelativeDocumentMoniker": "Services\\DeliveryService.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\DeliveryService.cs",
+              "RelativeToolTip": "Services\\DeliveryService.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAqwCEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:20:42.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DiscountService.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\DiscountService.cs",
+              "RelativeDocumentMoniker": "Services\\DiscountService.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Services\\DiscountService.cs",
+              "RelativeToolTip": "Services\\DiscountService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:20:13.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Package.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Models\\Package.cs",
+              "RelativeDocumentMoniker": "Models\\Package.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Models\\Package.cs",
+              "RelativeToolTip": "Models\\Package.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:19:25.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Work Space\\Rini\\Rini\\Courier\\CourierApplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwCgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:18:45.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
